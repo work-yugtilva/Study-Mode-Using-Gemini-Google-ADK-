@@ -1,4 +1,4 @@
-# Personal AI Tutor
+# Study Mode - Personal AI Tutor
 
 An intelligent, personalized AI tutor powered by Google Gemini 2.5 Pro with comprehensive memory capabilities and educational tools.
 
@@ -35,8 +35,8 @@ An intelligent, personalized AI tutor powered by Google Gemini 2.5 Pro with comp
 
 1. **Clone the repository**
    ```bash
-   git clone <repository-url>
-   cd personal-ai-tutor
+   git clone https://github.com/work-yugtilva/Study-Mode-Using-Gemini-Google-ADK-.git
+   cd Study-Mode-Using-Gemini-Google-ADK-
    ```
 
 2. **Install dependencies**
@@ -86,12 +86,13 @@ record_progress(user_id, "Calculus", 0.7, 8, 10, "chain rule", "basic derivative
 ## 🏗️ Project Structure
 
 ```
-personal-ai-tutor/
+Study-Mode-Using-Gemini-Google-ADK-/
 ├── my_agent/
 │   ├── __init__.py
 │   └── agent.py          # Main agent implementation
 ├── memory_system.py      # Memory system implementation
 ├── demo.py              # Demo script
+├── setup.py             # Setup script
 ├── requirements.txt      # Python dependencies
 ├── .gitignore          # Git ignore rules
 ├── LICENSE             # MIT License
@@ -180,7 +181,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 If you encounter any issues or have questions:
 
-1. Check the [Issues](https://github.com/your-username/personal-ai-tutor/issues) page
+1. Check the [Issues](https://github.com/work-yugtilva/Study-Mode-Using-Gemini-Google-ADK-/issues) page
 2. Create a new issue with detailed information
 3. Include error messages and steps to reproduce
 
